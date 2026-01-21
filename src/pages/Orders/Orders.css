@@ -1,0 +1,66 @@
+.orders-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 950px) {
+  .orders-split {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.panel-title {
+  margin: 6px 0 12px;
+}
+
+.order-card {
+  background: rgba(0, 0, 0, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.order-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.order-item {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.order-meta {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.order-price {
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.already {
+  opacity: 0.85;
+  font-size: 13px;
+}
+
+.small-btn {
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
